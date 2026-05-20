@@ -23,7 +23,7 @@ struct SettingsView: View {
                 }
                 Section("Peers on this Wi-Fi (\(discovery.peers.count))") {
                     if discovery.peers.isEmpty {
-                        Text("No peers visible yet. Make sure other devices are on the same Wi-Fi network with CommLink open.")
+                        Text("No peers visible yet. Make sure other devices are on the same Wi-Fi network with Teleppathy open.")
                             .font(.footnote)
                             .foregroundStyle(.secondary)
                     } else {
@@ -40,7 +40,7 @@ struct SettingsView: View {
                     }
                 }
                 Section {
-                    Text("CommLink uses Bonjour on the local network. The volume-down button is push-to-talk; volume-up sends a vibration alert to everyone on the active channel.")
+                    Text("Teleppathy uses Bonjour on the local network. The volume-down button is push-to-talk; volume-up sends a vibration alert to everyone on the active channel.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 } header: { Text("About") }

@@ -3,11 +3,11 @@ import Network
 import Combine
 import os
 
-/// Advertises this device on the local network and discovers other CommLink peers
-/// using a Bonjour service type of `_commlink._udp.`. Each device runs both an
+/// Advertises this device on the local network and discovers other Teleppathy peers
+/// using a Bonjour service type of `_teleppathy._udp.`. Each device runs both an
 /// `NWListener` (advertising) and an `NWBrowser` (discovering).
 final class DiscoveryService: ObservableObject {
-    static let serviceType = "_commlink._udp."
+    static let serviceType = "_teleppathy._udp."
     static let serviceDomain = "local."
 
     @Published private(set) var peers: [Peer] = []
@@ -23,8 +23,8 @@ final class DiscoveryService: ObservableObject {
         return new
     }()
 
-    private let log = Logger(subsystem: "com.commlink.app", category: "Discovery")
-    private let queue = DispatchQueue(label: "commlink.discovery")
+    private let log = Logger(subsystem: "com.teleppathy.app", category: "Discovery")
+    private let queue = DispatchQueue(label: "teleppathy.discovery")
     private var listener: NWListener?
     private var browser: NWBrowser?
     private var connections: [String: NWConnection] = [:]

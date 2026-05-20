@@ -1,14 +1,16 @@
-# CommLink
+# Teleppathy
 
 Local Wi-Fi push-to-talk for production crews. iOS prototype.
 
-CommLink turns iPhones (or iPads) on the same Wi-Fi into a multi-channel
-PTT radio. Devices auto-discover each other via Bonjour, voice flows over
-the local network, and the hardware volume buttons act as PTT and alert.
+No bulky over-the-head gear — just a sleek Bluetooth headphone and an
+iPhone in your pocket. Teleppathy turns iPhones (or iPads) on the same
+Wi-Fi into a multi-channel PTT radio. Devices auto-discover each other
+via Bonjour, voice flows over the local network, and the hardware
+volume buttons act as PTT and alert.
 
 ## Features
 
-- **Auto-discovery** — `_commlink._udp.` Bonjour service. No server, no login.
+- **Auto-discovery** — `_teleppathy._udp.` Bonjour service. No server, no login.
 - **Named channels** — create or join by name; everyone with the same name
   on the LAN is in the same channel. Join multiple channels at once.
 - **Volume-down = push-to-talk** — hold to transmit, release to stop.
@@ -21,11 +23,11 @@ the local network, and the hardware volume buttons act as PTT and alert.
 ## Project layout
 
 ```
-CommLink/
-├── CommLink.xcodeproj
-└── CommLink/
+Teleppathy/
+├── Teleppathy.xcodeproj
+└── Teleppathy/
     ├── App/
-    │   └── CommLinkApp.swift          SwiftUI @main entry
+    │   └── TeleppathyApp.swift        SwiftUI @main entry
     ├── Models/
     │   ├── AppSettings.swift          @AppStorage settings
     │   ├── Channel.swift              ObservableObject channel
@@ -43,7 +45,7 @@ CommLink/
     │   └── SettingsView.swift
     └── Resources/
         ├── Info.plist
-        └── CommLink.entitlements
+        └── Teleppathy.entitlements
 ```
 
 ## Build & run
@@ -52,10 +54,11 @@ Requires **Xcode 15+** and **iOS 17+** on device. The Bonjour KVO
 volume-button trick does not work in the simulator — you need real
 hardware.
 
-1. Open `CommLink/CommLink.xcodeproj` in Xcode.
+1. Open `Teleppathy/Teleppathy.xcodeproj` in Xcode.
 2. Set your **Development Team** under *Signing & Capabilities* on the
-   `CommLink` target. The bundle identifier is `com.commlink.CommLink`;
-   change it if that's already taken on your team.
+   `Teleppathy` target. The bundle identifier is
+   `com.teleppathy.Teleppathy`; change it if that's already taken on
+   your team.
 3. Plug in two iPhones (or run on one phone + ask a teammate to install).
 4. Make sure both are on the same Wi-Fi.
 5. Build and run. On first launch grant **microphone** and **local
@@ -64,7 +67,7 @@ hardware.
 ## How it works
 
 ### Discovery
-`DiscoveryService` advertises an `NWListener` of type `_commlink._udp.`
+`DiscoveryService` advertises an `NWListener` of type `_teleppathy._udp.`
 with a TXT record carrying a stable per-install UUID and the user's
 display name. An `NWBrowser` watches for the same service type and
 opens a UDP `NWConnection` to each new peer.

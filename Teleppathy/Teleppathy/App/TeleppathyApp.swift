@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct CommLinkApp: App {
+struct TeleppathyApp: App {
     @StateObject private var settings = AppSettings()
     @StateObject private var channelManager = ChannelManager()
     @StateObject private var discovery = DiscoveryService()

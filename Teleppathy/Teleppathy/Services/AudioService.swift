@@ -9,7 +9,7 @@ final class AudioService {
     static let sampleRate: Double = 16_000
     static let frameSize: AVAudioFrameCount = 320 // 20 ms @ 16 kHz
 
-    private let log = Logger(subsystem: "com.commlink.app", category: "Audio")
+    private let log = Logger(subsystem: "com.teleppathy.app", category: "Audio")
     private let engine = AVAudioEngine()
     private let playerNode = AVAudioPlayerNode()
     private let format: AVAudioFormat

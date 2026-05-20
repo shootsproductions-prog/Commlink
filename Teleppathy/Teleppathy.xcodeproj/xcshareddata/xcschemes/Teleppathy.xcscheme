@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "AA0000000000000000000010"
-               BuildableName = "CommLink.app"
-               BlueprintName = "CommLink"
-               ReferencedContainer = "container:CommLink.xcodeproj">
+               BuildableName = "Teleppathy.app"
+               BlueprintName = "Teleppathy"
+               ReferencedContainer = "container:Teleppathy.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,9 +45,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "AA0000000000000000000010"
-            BuildableName = "CommLink.app"
-            BlueprintName = "CommLink"
-            ReferencedContainer = "container:CommLink.xcodeproj">
+            BuildableName = "Teleppathy.app"
+            BlueprintName = "Teleppathy"
+            ReferencedContainer = "container:Teleppathy.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -62,9 +62,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "AA0000000000000000000010"
-            BuildableName = "CommLink.app"
-            BlueprintName = "CommLink"
-            ReferencedContainer = "container:CommLink.xcodeproj">
+            BuildableName = "Teleppathy.app"
+            BlueprintName = "Teleppathy"
+            ReferencedContainer = "container:Teleppathy.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

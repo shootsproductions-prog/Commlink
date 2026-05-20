@@ -14,7 +14,7 @@ struct ContentView: View {
                 Divider()
                 TransmitBar()
             }
-            .navigationTitle("CommLink")
+            .navigationTitle("Teleppathy")
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
                     Button { showingSettings = true } label: {

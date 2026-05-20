@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>
-	<string>CommLink</string>
+	<string>Teleppathy</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -48,12 +48,12 @@
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>CommLink uses the microphone for push-to-talk audio to your crew on the local Wi-Fi network.</string>
+	<string>Teleppathy uses the microphone for push-to-talk audio to your crew on the local Wi-Fi network.</string>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>CommLink discovers other CommLink devices on your Wi-Fi to enable push-to-talk channels.</string>
+	<string>Teleppathy discovers other Teleppathy devices on your Wi-Fi to enable push-to-talk channels.</string>
 	<key>NSBonjourServices</key>
 	<array>
-		<string>_commlink._udp</string>
+		<string>_teleppathy._udp</string>
 	</array>
 </dict>
 </plist>
